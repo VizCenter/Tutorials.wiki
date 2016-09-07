@@ -10,7 +10,7 @@
 
 ##Substance Designer Tutorials:
 
-*http://www.digitaltutors.com/software/Substance-Designer-tutorials
+* http://www.digitaltutors.com/software/Substance-Designer-tutorials
 
 
 
