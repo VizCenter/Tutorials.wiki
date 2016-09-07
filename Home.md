@@ -8,6 +8,10 @@
 
 * https://www.thefoundry.co.uk/products/modo/learn/
 
+##Substance Designer Tutorials:
+
+*http://www.digitaltutors.com/software/Substance-Designer-tutorials
+
 
 
 
